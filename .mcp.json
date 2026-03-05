@@ -1,0 +1,16 @@
+{
+    "mcpServers": {
+        "supabase": {
+            "command": "npx",
+            "args": [
+                "-y",
+                "@supabase/mcp-server-supabase@latest",
+                "--read-only=false"
+            ],
+            "env": {
+                "SUPABASE_URL": "https://yibvfrjlsyfbjksacrsv.supabase.co",
+                "SUPABASE_SERVICE_ROLE_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlpYnZmcmpsc3lmYmprc2FjcnN2Iiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc3MjcwMDE1NSwiZXhwIjoyMDg4Mjc2MTU1fQ.wsqN-GvQokg_Z0TKhBaay7adz4zS-LQoxlIHniBxEeo"
+            }
+        }
+    }
+}
